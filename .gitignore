@@ -7,10 +7,17 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies
 node_modules
+
+# Production build output
 dist
 dist-ssr
-*.local
+
+# Environment variables (CRITICAL: Never push API keys or secrets)
+.env
+.env.local
+.env.*.local
 
 # Editor directories and files
 .vscode/*
@@ -22,3 +29,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Test coverage (Optional, but good if you write tests later)
+coverage/
